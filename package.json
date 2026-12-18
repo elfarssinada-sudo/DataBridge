@@ -1,0 +1,12 @@
+{
+    "name": "databridge",
+    "version": "1.0.0",
+    "description": "XML interoperability and document conversion platform",
+    "main": "server.js",
+    "type": "commonjs",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "author": "Nada",
+    "private": true
+}

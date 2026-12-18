@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<university xmlns:s="urn:databridge:students"
+            xmlns:p="urn:databridge:professors">
+
+    <s:student id="101">
+        <s:name>Nada</s:name>
+        <s:master>WISD</s:master>
+    </s:student>
+
+    <p:professor id="201">
+        <p:name>Ahmed</p:name>
+        <p:module>XML</p:module>
+    </p:professor>
+
+</university>

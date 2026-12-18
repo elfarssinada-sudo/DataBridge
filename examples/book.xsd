@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="book">
+        <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="title">
+                    <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                            <xs:minLength value="3"/>
+                            <xs:maxLength value="100"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+                </xs:element>
+
+                <xs:element name="author"
+                            type="xs:string"
+                            minOccurs="1"
+                            maxOccurs="unbounded"/>
+
+                <xs:element name="price">
+                    <xs:simpleType>
+                        <xs:restriction base="xs:decimal">
+                            <xs:minExclusive value="0"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+                </xs:element>
+
+                <xs:element name="category">
+                    <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="Science"/>
+                            <xs:enumeration value="Technology"/>
+                            <xs:enumeration value="Literature"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+                </xs:element>
+
+            </xs:sequence>
+
+            <xs:attribute name="id"
+                          type="xs:positiveInteger"
+                          use="required"/>
+
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

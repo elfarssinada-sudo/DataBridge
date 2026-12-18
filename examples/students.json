@@ -1,0 +1,18 @@
+{
+    "students": {
+        "student": [
+            {
+                "@id": "101",
+                "name": "Nada",
+                "master": "WISD",
+                "city": "Fes"
+            },
+            {
+                "@id": "102",
+                "name": "Amina",
+                "master": "WISD",
+                "city": "Fes"
+            }
+        ]
+    }
+}

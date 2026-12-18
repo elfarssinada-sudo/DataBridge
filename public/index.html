@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>DataBridge | Universal Data Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="app.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="brand">
+
+            <div class="logo">↔</div>
+
+            <div>
+
+                <h1>DataBridge</h1>
+
+                <p>Universal Data Converter</p>
+
+            </div>
+
+        </div>
+
+        <div class="version">Version 1.0</div>
+
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+
+            <span class="eyebrow">
+                CONNECT. CONVERT. SIMPLIFY.
+            </span>
+
+            <h2>Transform your <span>data.</span></h2>
+
+            <p>
+                Your bridge between data formats.
+                Convert XML, JSON and YAML
+                effortlessly in one place.
+            </p>
+
+            <div class="formats">
+
+                <span class="json-format">JSON</span>
+
+                <span class="arrow">↔</span>
+
+                <span class="xml-format">XML</span>
+
+                <span class="arrow">↔</span>
+
+                <span class="yaml-format">YAML</span>
+
+            </div>
+
+        </section>
+
+        <section class="converter">
+
+            <h3>Choose a conversion mode</h3>
+
+            <div class="conversion-modes">
+
+                <button class="mode active"
+                        data-source="xml"
+                        data-target="json"
+                        aria-pressed="true">
+                    XML → JSON
+                </button>
+
+                <button class="mode"
+                        data-source="json"
+                        data-target="xml"
+                        aria-pressed="false">
+                    JSON → XML
+                </button>
+
+                <button class="mode"
+                        data-source="xml"
+                        data-target="yaml"
+                        aria-pressed="false">
+                    XML → YAML
+                </button>
+
+                <button class="mode"
+                        data-source="yaml"
+                        data-target="xml"
+                        aria-pressed="false">
+                    YAML → XML
+                </button>
+
+            </div>
+
+            <!-- XSD validation -->
+
+            <section class="validation-panel">
+
+                <label class="validation-option">
+
+                    <input type="checkbox"
+                           id="validateXsd">
+
+                    <span>Validate against XSD</span>
+
+                </label>
+
+                <div id="xsdControls"
+                     class="xsd-controls"
+                     hidden>
+
+                    <div class="xsd-file-row">
+
+                        <button id="uploadXsdBtn">
+                            Upload XSD
+                        </button>
+
+                        <input type="file"
+                               id="xsdFileInput"
+                               accept=".xsd"
+                               hidden>
+
+                        <span id="xsdFileName">
+                            No schema selected
+                        </span>
+
+                        <button id="removeXsdBtn"
+                                disabled>
+                            Remove
+                        </button>
+
+                    </div>
+
+                    <p class="validation-hint">
+
+                        Select an XSD schema to validate
+                        your XML document before completing
+                        the conversion.
+
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- Document editors -->
+
+            <div class="editors">
+
+                <section class="editor">
+
+                    <div class="editor-header">
+
+                        <label for="input">
+
+                            Input —
+                            <span id="sourceLabel">XML</span>
+
+                        </label>
+
+                        <button id="uploadBtn">
+                            Upload file
+                        </button>
+
+                        <input type="file"
+                               id="fileInput"
+                               accept=".xml,.json,.yaml,.yml"
+                               hidden>
+
+                    </div>
+
+                    <textarea id="input"
+                              spellcheck="false"
+                              placeholder="Paste your data or upload a file..."></textarea>
+
+                    <div class="editor-actions">
+
+                        <button id="exampleBtn">
+                            Load example
+                        </button>
+
+                        <button id="clearBtn">
+                            Clear
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <section class="editor">
+
+                    <div class="editor-header">
+
+                        <label for="output">
+
+                            Output —
+                            <span id="targetLabel">JSON</span>
+
+                        </label>
+
+                        <button id="copyBtn">
+                            Copy
+                        </button>
+
+                    </div>
+
+                    <textarea id="output"
+                              spellcheck="false"
+                              placeholder="Your converted data will appear here..."
+                              readonly></textarea>
+
+                    <div class="editor-actions">
+
+                        <button id="downloadBtn">
+                            Download result
+                        </button>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <button id="convertBtn" class="convert-btn">
+                ↔ Convert document
+            </button>
+
+            <p id="status" role="status"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p><strong>DataBridge</strong></p>
+
+        <p>Your bridge between data formats.</p>
+
+        <p>© 2026 DataBridge. All rights reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
