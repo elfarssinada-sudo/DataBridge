@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="students.xsd">
+    <student id="101">
+        <name>Nada</name>
+        <master>ABC</master>
+        <city>Fes</city>
+    </student>
+</students>

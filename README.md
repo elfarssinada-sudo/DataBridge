@@ -447,6 +447,23 @@ Manual testing covers:
 
 An automated test suite is not currently included.
 
+
+### Test Documents
+
+The `examples/` directory contains intentionally valid
+and invalid documents for testing.
+
+| File | Purpose |
+|---|---|
+| `students.xml` | Valid XML document |
+| `students.xsd` | XML Schema definition |
+| `invalid-syntax.xml` | Test XML syntax error handling |
+| `invalid-schema.xml` | Test XSD validation error handling |
+
+The invalid documents contain deliberate errors
+and are provided for testing purposes.
+
+
 ## Limitations
 
 - XSD 1.0 support.
